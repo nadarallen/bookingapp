@@ -1,0 +1,7 @@
+<resources>
+<string name="app_name">BookingApp</string>
+    <string name="google_maps_key">AIzaSyChjvHEvTiO9eLzN5wnqv5O60SoVPEf6ww</string>
+    <string name="default_web_client_id">
+        913544035415-1pso8rlu2drvdvjv3t54ju91ckja193t.apps.googleusercontent.com
+    </string>
+</resources>
